@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="PULUT PS - Belanja pulut pilihan dengan mudah. Pilih produk dan pesan langsung melalui WhatsApp.">
+  <title>PULUT PS | Toko Pulut Online</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="announcement">PULUT PS • Pilihan praktis, belanja lebih mudah</div>
+  <header class="header">
+    <a class="brand" href="#" aria-label="PULUT PS beranda">
+      <span class="brand-mark">PS</span>
+      <span><b>PULUT PS</b><small>OFFICIAL STORE</small></span>
+    </a>
+    <nav class="nav">
+      <a href="#beranda">Beranda</a>
+      <a href="#produk">Produk</a>
+      <a href="#tentang">Tentang Kami</a><a href="#cek-ongkir">Cek Ongkir</a>
+    </nav>
+    <button class="cart-button" id="cartOpen" aria-label="Buka keranjang">
+      <span>Keranjang</span><b id="cartCount">0</b>
+    </button>
+  </header>
+
+  <main>
+    <section class="hero" id="beranda">
+      <div class="hero-copy">
+        <div class="eyebrow"><span></span> TOKO ONLINE PULUT</div>
+        <h1>Pilihan Pulut<br><em>Andalan Anda.</em></h1>
+        <p>Temukan produk pulut PULUT PS dalam pilihan kemasan praktis. Pilih produk favorit, masukkan ke keranjang, lalu pesan dengan mudah.</p>
+        <a class="primary-btn" href="#produk">Belanja Sekarang <span>↗</span></a>
+        <div class="hero-notes"><span>✓ Pilihan ukuran</span><span>✓ Pesan via WhatsApp</span></div>
+      </div>
+      <div class="hero-art">
+        <div class="art-glow"></div>
+        <div class="hero-badge">PULUT<br><strong>PS</strong></div>
+        <div class="product-visual">
+          <div class="pack-top">PULUT PS</div>
+          <div class="pack-window"><div class="brown-grains"></div></div>
+          <div class="pack-label">PULUT<br><small>PILIHAN</small></div>
+          <div class="pack-bottom">KUALITAS PILIHAN</div>
+        </div>
+        <div class="floating-tag">PILIHAN<br><b>TERBAIK</b></div>
+      </div>
+    </section>
+
+    <section class="benefits">
+      <div><span class="benefit-icon">✦</span><b>Produk pilihan</b><small>Dipilih untuk kebutuhan Anda</small></div>
+      <div><span class="benefit-icon">▣</span><b>Kemasan praktis</b><small>Pilihan ukuran tersedia</small></div>
+      <div><span class="benefit-icon">↗</span><b>Pesan mudah</b><small>Checkout langsung via WhatsApp</small></div>
+    </section>
+
+    <section class="products-section" id="produk">
+      <div class="section-heading">
+        <div><div class="eyebrow">KOLEKSI KAMI</div><h2>Produk <em>PULUT PS</em></h2><p>Pilih ukuran yang sesuai dengan kebutuhan Anda.</p></div>
+        <div class="product-count">KOLEKSI PRODUK <b>01—03</b></div>
+      </div>
+      <div class="product-grid" id="productGrid"></div>
+    </section>
+
+
+    <section class="shipping-section" id="cek-ongkir">
+      <div class="section-heading">
+        <div><div class="eyebrow">PENGIRIMAN</div><h2>Cek <em>Ongkir</em></h2><p>Periksa estimasi ongkos kirim ke alamat tujuan Anda.</p></div>
+      </div>
+      <div class="shipping-panel">
+        <div class="shipping-field">
+          <label for="destination">Kota/kabupaten tujuan</label>
+          <input id="destination" type="text" placeholder="Contoh: Bandung" autocomplete="off">
+          <small>Masukkan nama kota/kabupaten tujuan.</small>
+        </div>
+        <div class="shipping-field">
+          <label for="shippingWeight">Berat total (gram)</label>
+          <input id="shippingWeight" type="number" min="1" value="500" placeholder="Contoh: 500">
+          <small>Sesuaikan dengan total berat keranjang.</small>
+        </div>
+        <div class="shipping-field">
+          <label for="courier">Kurir</label>
+          <select id="courier">
+            <option value="jne">JNE</option><option value="jnt">J&T</option>
+            <option value="sicepat">SiCepat</option><option value="pos">POS Indonesia</option>
+            <option value="tiki">TIKI</option><option value="anteraja">AnterAja</option>
+          </select>
+        </div>
+        <button class="primary-btn shipping-submit" id="checkShipping">Cek Ongkir <span>↗</span></button>
+        <div id="shippingResults" class="shipping-results" aria-live="polite">Hasil ongkir akan tampil di sini setelah API diaktifkan.</div>
+      </div>
+      <p class="shipping-disclaimer">Tarif dan layanan mengikuti hasil API kurir/aggregator. Pastikan alamat asal toko dan API Key sudah dikonfigurasi di Netlify.</p>
+    </section>
+
+    <section class="about" id="tentang">
+      <div class="about-symbol">PS</div>
+      <div><div class="eyebrow">KENALI PULUT PS</div><h2>Belanja pulut jadi<br><em>lebih praktis.</em></h2>
+      <p>PULUT PS hadir sebagai toko online untuk memudahkan Anda menemukan dan memesan produk pulut. Kami menyediakan pilihan kemasan yang dapat disesuaikan dengan kebutuhan.</p>
+      <a href="#produk" class="text-link">Lihat semua produk <span>→</span></a></div>
+    </section>
+  </main>
+
+  <footer><a class="footer-brand" href="#">PULUT PS</a><span>Belanja mudah, langsung dari toko kami.</span><small>© <span id="year"></span> PULUT PS. All rights reserved.</small></footer>
+
+  <div class="overlay" id="overlay"></div>
+  <aside class="cart-drawer" id="cartDrawer" aria-label="Keranjang belanja">
+    <div class="drawer-head"><div><small>RINGKASAN</small><h3>Keranjang Anda</h3></div><button id="cartClose" class="close-btn" aria-label="Tutup">×</button></div>
+    <div id="cartItems" class="cart-items"><p class="empty-cart">Keranjang masih kosong.</p></div>
+    <div class="drawer-bottom"><div class="total-line"><span>Total</span><strong id="cartTotal">Rp0</strong></div>
+      <button class="checkout-btn" id="checkoutBtn">Checkout via WhatsApp <span>↗</span></button>
+      <small class="checkout-note">Pesanan akan dikirim ke WhatsApp untuk konfirmasi.</small>
+    </div>
+  </aside>
+  <script src="script.js"></script>
+</body>
+</html>
